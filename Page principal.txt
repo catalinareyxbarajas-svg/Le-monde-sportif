@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Le Monde Sportif</title>
+    <link rel="stylesheet" href="style1.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1>Le Monde Sportif</h1>
+
+  <p>Ce site web présente deux activités sportives populaires à travers le monde : le football et le volley ball. Chaque page dédiée détaille l'une des disciplines et inclut des références à des matchs.</p>
+  
+    <h2>Football</h2>
+    <img src='img/import/devoi.jpg' />
+    <p><a href="Football">Voir Football</a></p>
+
+    <h2>Volley Ball</h2>
+   
+    <p><a href="VolleyBall.html">Voir la page du Volley Ball</a></p>
+</body>
+</html><img src='img/import/equipo-voleibo.jpg' <img 

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Le Monde Sportif - Football</title>
+    <link rel="stylesheet" href="style2.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1>Football</h1>
+
+   
+    <p><a href="Page principal">Retour à la page principal</a></p>
+</body>
+</html><img src='img/import/fot.jpg' <img src='img/import/fot.jpg' />
+
+<p>on voit un moment intense du match final de la Coupe du Monde de la FIFA 2022 entre l'Argentine et la France, tenue au Stade Lusail au Qatar. On voit notamment Kylian Mbappé (maillot numéro 10 de la France) en action au milieu du terrain, avec des coéquipiers comme Théo Hernandez (numéro 22) et Antoine Griezmann (numéro 7) aux alentours, ainsi que des joueurs argentins en maillots bleu et blanc à rayures verticales. L'arrière-plan montre une foule dense de supporters, dont beaucoup portent des couleurs argentines, créant une atmosphère palpitante typique d'une finale mondiale.<p>
